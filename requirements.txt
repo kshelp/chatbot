@@ -1,0 +1,7 @@
+# 패키지 설치
+# pip install -r requirements.txt
+flask
+openai==1.75.0
+pytz
+retry
+tavily-python
